@@ -10,12 +10,12 @@
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_LINK">
-<img src="https://www.linkedin.com/in/aastha1919/">
+<a href="https://www.linkedin.com/in/aastha1919/">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="YOUR_LEETCODE_LINK">
-<img src="https://leetcode.com/u/doraemonnn1906/">
+<a href="https://leetcode.com/u/doraemonnn1906/">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode">
 </a>
 
 <a href="YOUR_GITHUB_LINK">
