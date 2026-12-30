@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=AASTHA%20RAWAT&fontSize=50&fontAlignY=35&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Aastha%20Rawat&fontSize=30&fontAlignY=30desc=Computer%20Science%20Student%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<br/>
 
-<h3>Computer Science Student | AI/ML Enthusiast</h3>
-
-<p>Learning, Building and Exploring Technology 🚀</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Data+Structures+%26+Algorithms;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Code" />
 
 </div>
+
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 class Aastha:
     def __init__(self):
         self.name = "Aastha Rawat"
-        self.education = "BTech Computer Science(2025-2029)"
+        self.education = "BTech Computer Science with AI/ML specialisation(2025-2029)"
         self.cgpa=8.6
         self.university = "Graphic Era University"
         self.interests = [
@@ -45,97 +45,63 @@ class Aastha:
             "Problem Solving",
             "Software Development"
         ]
-        self.languages = ["C", "C++", "Python"]
-
+        self.languages = ["C", "C++", "Python","JavaScript"]
+        self.currently_learning = "Exploring AI/ML"
     def say_hi(self):
-        print("Welcome to my GitHub profile!")
+        print("Thanks for visiting my profile!")
 
 me = Aastha()
 me.say_hi()
-
-
-This will create the Python-style introduction shown in your reference.
-
-# Part 4 — Add your projects and skills
-
-## Step 8. Add your projects
-
-Below your About Me section, paste:
-
-```markdown
+```
 ---
 
 ## 🚀 Featured Projects
 
 ### 📚 Digital Notes Management System
-- A C++ based academic notes management application.
-- Uses Data Structures and Algorithms.
+
+A C++ based application designed to organise and manage academic notes.
+
+- Implemented using Data Structures and Algorithms.
 - Supports adding, searching, editing and deleting notes.
+- Includes PDF file access.
+- Tech Stack: C++, DSA
 
-### 🤖 AI/ML Projects
-- Add your machine learning projects here.
-- Include project descriptions and GitHub repository links.
+### 💻 Problem Solving
 
-### 💻 Other Projects
-- Add your other coding projects here.
+- Practising Data Structures and Algorithms.
+- Solving coding challenges on LeetCode.
+- Exploring algorithmic problem-solving techniques.
+
+### 🤖 AI & Machine Learning
+
+- Exploring Artificial Intelligence and Machine Learning.
+- Learning the fundamentals of intelligent systems.
+- Interested in building AI-powered applications.
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech Stack & Tools
 
-### Languages
+<div align="center">
 
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
 
 ### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
+<img src="https://skillicons.dev/icons?i=html,css" />
 
-### Tools
+### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" width="48%"/>
-
-</div>
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" width="70%"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
----
 
-## 📈 Contribution Graph
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" width="100%"/>
 
-</div>
----
 
-## 🏆 GitHub Trophies
 
-<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&column=6" width="100%"/>
-
-</div>
