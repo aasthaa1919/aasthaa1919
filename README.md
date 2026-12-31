@@ -1,11 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Aastha%20Rawat&fontSize=30&fontAlignY=30desc=Computer%20Science%20Student%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=Aastha%20Rawat&fontSize=45&fontAlignY=30&desc=Computer%20Science%20Student%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Data+Structures+%26+Algorithms;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Code" />
-
 </div>
+
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Learning+Data+Structures+%26+Algorithms+%F0%9F%A7%A9;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80;Turning+Ideas+Into+Code+%F0%9F%92%BB" />
+</div>
+
 
 
 <div align="center">
@@ -97,6 +102,65 @@ A C++ based application designed to organise and manage academic notes.
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=aasthaa1919&show_icons=true&theme=tokyonight" width="48%" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aasthaa1919&layout=compact&theme=tokyonight" width="48%" />
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=aasthaa1919&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+---
+
+## 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aasthaa1919&theme=tokyo-night&hide_border=true" width="100%" />
+
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aastha1919/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:aastharawat425@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  💬 Open to learning, collaboration, and exciting opportunities!
+</p>
+
+
+---
+
+
+<div align="center">
+
+### ✨ THANKS FOR VISITING MY PROFILE !✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+</div>
+
+
+
+
 
 
 
