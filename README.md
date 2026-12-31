@@ -27,7 +27,7 @@
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github">
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:aastharawat425@gmail.com">
 <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail">
 </a>
 
