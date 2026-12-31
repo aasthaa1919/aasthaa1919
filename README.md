@@ -23,7 +23,7 @@
 <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode">
 </a>
 
-<a href="YOUR_GITHUB_LINK">
+<a href="https://github.com/aasthaa1919">
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github">
 </a>
 
