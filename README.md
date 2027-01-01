@@ -18,6 +18,9 @@
 <a href="https://www.linkedin.com/in/aastha1919/">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
 </a>
+<a href="https://www.kaggle.com/aastharawatt">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
+</a>
 
 <a href="https://leetcode.com/u/doraemonnn1906/">
 <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode">
